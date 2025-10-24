@@ -1,0 +1,11 @@
+name: gt-cadquery
+channels:
+  - CadQuery
+  - conda-forge
+dependencies:
+  - cadquery
+  - cq-editor=master
+  # - pip
+  # - pip:
+  #   - cqkit
+  #   - "git+https://github.com/gumyr/cq_warehouse.git#egg=cq_warehouse"

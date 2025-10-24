@@ -1,0 +1,6 @@
+# Mamba Environment
+/mamba/env/
+/out/
+
+# Python
+__pycache__/

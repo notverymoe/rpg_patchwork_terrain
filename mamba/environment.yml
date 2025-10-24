@@ -1,0 +1,9 @@
+name: gt-build123d
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.12
+  - pip
+  - pip:
+    - build123d
+    - yacv-server

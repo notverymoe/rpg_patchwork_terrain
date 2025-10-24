@@ -1,0 +1,37 @@
+# // Copyright 2025 Natalie Baker // Apache v2 // #
+# This file should be sourced in your shell when you
+# want to develop or build this project.
+# 
+# This will install or update the mamba environment
+# into the repo, then activate it immediately allowing
+# for development/compilation.
+
+if [[ "$(basename -- ${0})" != "mamba-env.rc" ]]; then
+    echo "\033[0;31m[mamba-env]\033[0m Error: This file should not be run, source it instead"
+else
+    ENV_YML=$(realpath -m $(dirname "$0")/environment.yml)
+    ENV_DIR=$(realpath -m $(dirname "$0")/env)/
+
+    echo "\033[0;32m[mamba-env]\033[0m Looking for local Mamba environment at: ${ENV_DIR}"
+
+    if [ -d $ENV_DIR ]; then
+        # If your prompt allows args to `source` invokation, you can pass fast to skip update
+        if [[ "${1}" != "fast" ]]; then
+            echo "\033[0;32m[mamba-env]\033[0m Exists. Updating local Mamba environment."
+            mamba env update --prefix $ENV_DIR -f $ENV_YML --prune
+        else
+            echo "\033[0;32m[mamba-env]\033[0m Exists. Fast startup, updating skipped."
+        fi
+    else
+        echo "\033[0;32m[mamba-env]\033[0m Missing. Installing local Mamba environment."
+        rm -rf $ENV_DIR
+        mamba create --prefix $ENV_DIR -f $ENV_YML
+    fi
+
+    echo "\033[0;32m[mamba-env]\033[0m Activating local Mamba environment."
+
+    mamba activate $ENV_DIR
+
+    echo "\033[0;32m[mamba-env]\033[0m Ready to use!"
+
+fi

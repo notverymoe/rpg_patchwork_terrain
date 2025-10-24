@@ -15,9 +15,14 @@ This was created as a competitive alternative to existing systems which contain 
 ```
 Copyright © 2025 Natalie Baker
 
-Licensed under either of the "Creative Commons Attribution 4.0 International (CC BY 4.0)" or the "Apache License Version 2.0", or both, at your option.
+Licensed under either of the "Creative Commons Attribution 4.0
+International (CC BY 4.0)" or the "Apache License Version 2.0",
+or both, at your option.
 
-Unless you explicitly state otherwise, any contribution intentionally submitted for inclusion in Patchwork Terrain by you, as defined in the Apache License Version 2.0, shall be dual licensed as above, without any additional terms or conditions. 
+Unless you explicitly state otherwise, any contribution intentionally
+submitted for inclusion in Patchwork Terrain by you, as defined in the
+Apache License Version 2.0, shall be dual licensed as above, without
+any additional terms or conditions. 
 ```
 
 The full text for the Creative Commons Attribution 4.0 International (CC BY 4.0) license can be found here:

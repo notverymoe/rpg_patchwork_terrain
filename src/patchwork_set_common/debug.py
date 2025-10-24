@@ -1,4 +1,6 @@
-# // Copyright 2025 Natalie Baker // Apache v2 // #
+# // Copyright 2025 Natalie Baker // Apache-2.0 // CC-BY 4.0 // #
+
+
 
 # This file outputs some internally used parts/sketches for debugging purposes
 

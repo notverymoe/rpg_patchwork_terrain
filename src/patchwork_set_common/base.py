@@ -1,7 +1,5 @@
 # // Copyright 2025 Natalie Baker // Apache-2.0 // CC-BY 4.0 // #
 
-
-
 # The base set contains pieces that should be useful en masse
 
 import sys

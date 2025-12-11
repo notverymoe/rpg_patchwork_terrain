@@ -1,7 +1,5 @@
 # // Copyright 2025 Natalie Baker // Apache-2.0 // CC-BY 4.0 // #
 
-
-
 # The extended set has full support, but contains less-used pieces.
 #
 # Really this division is mostly about development speed. Compiling

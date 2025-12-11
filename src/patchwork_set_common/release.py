@@ -1,7 +1,5 @@
 # // Copyright 2025 Natalie Baker // Apache-2.0 // CC-BY 4.0 // #
 
-
-
 import patchwork_set_common.base
 import patchwork_set_common.extended
 

@@ -1,7 +1,5 @@
 # // Copyright 2025 Natalie Baker // Apache-2.0 // CC-BY 4.0 // #
 
-
-
 from build123d import *
 
 import patchwork_util as util
